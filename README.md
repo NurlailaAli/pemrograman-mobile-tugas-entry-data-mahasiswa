@@ -1,6 +1,5 @@
 # Program Entry & Pencarian Data Mahasiswa 
 
-## Identitas 
 - **Nama** : Nurlaila Ali  
 - **NPM**  : 07352311169  
 
